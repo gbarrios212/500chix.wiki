@@ -5,7 +5,7 @@
 
 | column name | data type | details | 
 | :--- | :--- | :--- |
-| `id` | username | not null, primary key |
+| `id` | integer | not null, primary key |
 | `username` | string | not null, indexed, unique |
 | `email` | string | not null, indexed, unique |
 | `password_digest` | string | not null |
@@ -17,4 +17,27 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
+## `photos`
+| column name | data type | details | 
+| :--- | :--- | :--- |
+| `id` | integer | not null, primary key |
+| `author_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `author_id` references `users`
+* index on `:author_id], unique: true`
+
+
 ## `affection`
+| column name | data type | details | 
+| :--- | :--- | :--- |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed, foreign key |
+| `photo_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `user_id` references `users`
+* `photo_id` references `photos`
+* index on `[:chirp_id, :user_id], unique: true`
