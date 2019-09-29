@@ -3,7 +3,7 @@
 
 ## `users`
 
-| Column Name | Data Type | Details | 
+| column name | data type | details | 
 | :--- | :--- | :--- |
 | id | username | not null, primary key |
 | username | string | not null, indexed, unique |
