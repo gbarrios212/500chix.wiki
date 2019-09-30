@@ -9,22 +9,32 @@
 * Users can't use certain features without logging in (commenting on photographs and liking images)
 
 ### 3. Post Pictures (10/10/2019, 2 days)
-* Location 
-* 
+* Location links to google maps
+* Users can include information about gear used 
+* Users can tag categories 
+* Photos may be featured in galleries 
+* Photos can be viewed in fullscreen and carousel mode 
+* Users can comment on, share, and like photos 
 
 ### 4. Follows (10/12/2019, 2 days)
 * Users must be logged in to follow 
 
 
+
 ### 5. Home Feed (10/14/2019, 2 days)
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+* Users may view a collection of most popular images by day in gallery view 
+* 
 
 ### 6. Profile Page (10/16/2019, 2 days)
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+* Profile page displays users photo
+* Cover photos 
+* Collection of likes 
+* total views 
+* total followers 
+* total following
+* Users may display curations of photos across the site 
+
+
 
 ### 7. A production README (10/17/2019, 0.5 days)
 
