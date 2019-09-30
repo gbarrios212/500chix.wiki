@@ -9,14 +9,12 @@
 * Users can't use certain features without logging in (commenting on photographs and liking images)
 
 ### 3. Post Pictures (10/10/2019, 2 days)
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+* Location 
+* 
 
 ### 4. Follows (10/12/2019, 2 days)
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+* Users must be logged in to follow 
+
 
 ### 5. Home Feed (10/14/2019, 2 days)
 Adequate styling
@@ -31,3 +29,4 @@ Adequate and appropriate seeds to demonstrate the feature
 ### 7. A production README (10/17/2019, 0.5 days)
 
 ### Bonus: Tags, Discover, Notifications
+* messaging/sharing
