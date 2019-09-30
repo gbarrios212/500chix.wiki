@@ -53,6 +53,30 @@
 * belongs to one `author` through `photo` 
 
 
+## `comments`
+| column name | data type | details | 
+| :--- | :--- | :--- |
+| `id` | integer | not null, primary key |
+| `author_id` | integer | not null, indexed, foreign key |
+| `photo_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `author_id` references `users`
+* `photo_id` references `photos`
+
+## `follows`
+| column name | data type | details | 
+| :--- | :--- | :--- |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `user_id` references `users`
+* `photo_id` references `photos`
+
+
 ## `categories` (bonus)
 | column name | data type | details | 
 | :--- | :--- | :--- |
