@@ -59,11 +59,13 @@
 | `id` | integer | not null, primary key |
 | `author_id` | integer | not null, indexed, foreign key |
 | `photo_id` | integer | not null, indexed, foreign key |
+| `parent_comment_id | integer | foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `author_id` references `users`
 * `photo_id` references `photos`
+* `parent_comment_id` references `comments`, is optional
 
 ## `follows`
 | column name | data type | details | 
