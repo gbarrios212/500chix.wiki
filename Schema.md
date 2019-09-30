@@ -22,6 +22,7 @@
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
 | `location` | string | not null |
+| description | string | not null |
 | `author_id` | integer | not null, indexed, foreign key |
 | `category_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
@@ -34,6 +35,7 @@
 * has many `comments` 
 * has many `follows` through `author` 
 * has many `categories` 
+* pulse? views? description options?
 
 ## `likes`
 | column name | data type | details | 
