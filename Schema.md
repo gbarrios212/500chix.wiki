@@ -22,14 +22,15 @@
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
 | `location` | string | not null |
-| description | string | not null |
+| `description` | string | not null |
 | `author_id` | integer | not null, indexed, foreign key |
-| `category_id` | integer | not null, indexed, foreign key |
+| `category_id` | integer | foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `author_id` references `users`
-* index on `:author_id], unique: true`
+* `category_id` references `categories`
+* index on `:author_id, unique: true`
 * has one `author` 
 * has many `likes`
 * has many `comments` 
@@ -48,7 +49,6 @@
 
 * `user_id` references `users`
 * `photo_id` references `photos`
-* index on `[:chirp_id, :user_id], unique: true`
 * belongs to one `photo` 
 * belongs to one `author` through `photo` 
 
