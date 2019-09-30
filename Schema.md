@@ -22,6 +22,7 @@
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
 | `author_id` | integer | not null, indexed, foreign key |
+| `category_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -32,7 +33,6 @@
 * has many `comments` 
 * has many `follows` through `author` 
 * has many `categories` 
-
 
 ## `likes`
 | column name | data type | details | 
@@ -48,3 +48,15 @@
 * index on `[:chirp_id, :user_id], unique: true`
 * belongs to one `photo` 
 * belongs to one `author` through `photo` 
+
+
+## `categories` (bonus)
+| column name | data type | details | 
+| :--- | :--- | :--- |
+| `id` | integer | not null, primary key |
+| `title` | string | not null, indexed, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+
+### bonus: Tags, Discover, Notifications
