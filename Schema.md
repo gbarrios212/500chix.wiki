@@ -59,7 +59,7 @@
 | `id` | integer | not null, primary key |
 | `author_id` | integer | not null, indexed, foreign key |
 | `photo_id` | integer | not null, indexed, foreign key |
-| `parent_comment_id | integer | foreign key |
+| `parent_comment_id` | integer | foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -88,4 +88,4 @@
 | `updated_at` | datetime | not null |
 
 
-### bonus: Tags, Discover, Notifications
+### Bonus: Tags, Discover, Notifications
