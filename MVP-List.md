@@ -29,3 +29,5 @@ Smooth, bug-free navigation
 Adequate and appropriate seeds to demonstrate the feature
 
 ### 7. A production README (10/17/2019, 0.5 days)
+
+### bonus: Tags, Discover, Notifications
