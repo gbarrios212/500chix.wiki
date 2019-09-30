@@ -23,6 +23,7 @@
 | `id` | integer | not null, primary key |
 | `location` | string | not null |
 | `description` | text | not null |
+| `popular` | boolean | not null, default false |
 | `author_id` | integer | not null, indexed, foreign key |
 | `category_id` | integer | foreign key |
 | `created_at` | datetime | not null |
