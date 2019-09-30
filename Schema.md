@@ -27,9 +27,14 @@
 
 * `author_id` references `users`
 * index on `:author_id], unique: true`
+* has one `author` 
+* has many `likes`
+* has many `comments` 
+* has many `follows` through `author` 
+* has many `categories` 
 
 
-## `affection`
+## `likes`
 | column name | data type | details | 
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
@@ -41,3 +46,5 @@
 * `user_id` references `users`
 * `photo_id` references `photos`
 * index on `[:chirp_id, :user_id], unique: true`
+* belongs to one `photo` 
+* belongs to one `author` through `photo` 
