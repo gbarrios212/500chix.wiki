@@ -1,7 +1,7 @@
 ```js
 {
   entities: {
-    chirps: {
+    photos: {
       1: {
         id: 1,
         body: "bluebirds like blueberries",
@@ -31,7 +31,7 @@
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
-    chirpLikes: {
+    photoLikes: {
       10: {
         likerId: 11,
         chirpId: 1,
@@ -51,7 +51,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    photoForm: ["Description cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
