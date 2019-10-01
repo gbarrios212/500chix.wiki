@@ -73,12 +73,13 @@
 | column name | data type | details | 
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign key |
+| `following_id` | integer | not null, indexed, foreign key |
+| `follower_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `user_id` references `users`
-* `photo_id` references `photos`
+* `following_id` references `users`
+* `follower_id` references `users`
 
 
 ## `categories` (bonus)
