@@ -57,6 +57,7 @@
         id: 1,
         location: "Brooklyn, New York"
         description: "Feeling blue",
+        image_url: "https://bit.ly/2o9YP72"
         popular: true,
         author_id: 2
       }
@@ -139,3 +140,6 @@
   },
   session: { currentUserId: 3 }
 }
+
+Q: keep likes as array on photo? 
+Q: keep follows as array on users?
