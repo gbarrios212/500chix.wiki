@@ -83,6 +83,12 @@
         author_id: 1,
         photo_id: 4
       }
+      5: {
+        id: 5,
+        body: "Love the lighting here!" 
+        author_id: 2,
+        photo_id: 2
+      }
     },
     Likes: {
       10: {
