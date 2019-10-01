@@ -1,6 +1,19 @@
 ```js
 {
   entities: {
+    users: {
+      11: {
+        id: 11,
+        username: "blue_macaw",
+        authoredChirpIds: [1, 3],        
+      },
+      25: {
+        id: 25,
+        username: "blue_toucan",
+        authoredChirpIds: [2],
+        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      }
+    },
     photos: {
       1: {
         id: 1,
@@ -18,20 +31,35 @@
         authorId: 11,
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+    comments: {
+      10: {
+        likerId: 11,
+        chirpId: 1,
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      11: {
+        likerId: 25,
+        chirpId: 1,
+      },
+      12: {
+        likerId: 25,
+        chirpId: 3,
       }
     },
-    photoLikes: {
+    Likes: {
+      10: {
+        likerId: 11,
+        chirpId: 1,
+      },
+      11: {
+        likerId: 25,
+        chirpId: 1,
+      },
+      12: {
+        likerId: 25,
+        chirpId: 3,
+      }
+    },
+    Follows: {
       10: {
         likerId: 11,
         chirpId: 1,
