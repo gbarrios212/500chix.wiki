@@ -12,7 +12,7 @@
 * Users can share photos 
 * Users can include information about gear used 
 * Location of photograph links to google maps 
-* Photos may be featured in galleries 
+* Photos may be featured in galleries (TBD)
 * Photos can be viewed in fullscreen and carousel mode 
 * Users can comment on, share, and like photos 
 
