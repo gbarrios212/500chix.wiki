@@ -6,19 +6,22 @@
         id: 1,
         username: "hundred_acres",
         email: "jramos45@gmail.com"
-        photo_ids: [1, 2, 3],        
+        photo_ids: [1, 2, 3],
+        followers: [3], 
       },
       2: {
         id: 2,
         username: "rdale__400",
         email: "reberavi99@gmail.com"
         photo_ids: [4, 5], 
+        followers: [1, 2],
       }
       3: {
         id: 1,
         username: "bill@bill.net",
         email: "bill@bill.netnet"
-        photo_ids: [],        
+        photo_ids: [],  
+        followers: [],     
     },
     photos: {
       1: {
@@ -27,7 +30,9 @@
         description: "Blue Canon 70D 50mm USM II",
         image_url: "https://bit.ly/2oeO0jS"
         popular: false,
-        author_id: 1
+        author_id: 1,
+        likes: [],
+        comments: [1, 2]
       },
       2: {
         id: 1,
@@ -35,7 +40,9 @@
         description: "untitled Nikon d3700",
         image_url: "https://bit.ly/2niZTp8"
         popular: false,
-        author_id: 1
+        author_id: 1,
+        likes: [],
+        comments: [5]
       },
       3: {
         id: 1,
@@ -43,7 +50,9 @@
         description: "Grooves Canon 70D 50mm USM II",
         image_url: "https://bit.ly/2obPbka"
         popular: false,
-        author_id: 1
+        author_id: 1,
+        likes: [],
+        comments: []
       },
       4: {
         id: 1,
@@ -51,7 +60,9 @@
         description: "took off this morning",
         image_url: "https://bit.ly/2mCwwh7"
         popular: true,
-        author_id: 2
+        author_id: 2,
+        likes: [2, 3],
+        comments: [3, 4]
       },
       5: {
         id: 1,
@@ -59,7 +70,9 @@
         description: "Feeling blue",
         image_url: "https://bit.ly/2o9YP72"
         popular: true,
-        author_id: 2
+        author_id: 2,
+        likes: [1],
+        comments: []
       }
     },
     comments: {
@@ -143,3 +156,4 @@
 
 Q: keep likes as array on photo? 
 Q: keep follows as array on users?
+       Q: reference follow id or users following/being followed in array?
