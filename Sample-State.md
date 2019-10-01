@@ -159,4 +159,4 @@
 
 Q: keep likes as array on photo? 
 Q: keep follows as array on users?
-       Q: reference follow id or users following/being followed in array?
+       Q: reference follow id or users id?
