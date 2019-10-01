@@ -91,31 +91,37 @@
       }
     },
     Likes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+      1: {
+        id: 1
+        user_id: 3,
+        photo_id: 5,
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
+      2: {
+        id: 2
+        user_id: 1,
+        photo_id: 4,
       },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+      3: {
+        id: 3
+        user_id: 3,
+        photo_id: 4,
       }
     },
     Follows: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+      1: {
+        id: 1,
+        following_id: 2 
+        follower_id: 3,
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
+      2: {
+        id: 2,
+        following_id: 2 
+        follower_id: 1,
       },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+      3: {
+        id: 3,
+        following_id: 1 
+        follower_id: 2,
       },
     }
   },
@@ -124,7 +130,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    photoForm: ["Description cannot be blank"],
+    loggedOutError: ["Must be logged in to access this feature"],
+    photoForm: ["Description cannot be blank"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 3 }
 }
