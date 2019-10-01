@@ -7,21 +7,24 @@
         username: "hundred_acres",
         email: "jramos45@gmail.com"
         photo_ids: [1, 2, 3],
-        followers: [3], 
+        follower_ids: [2], 
+        following_ids: [2]
       },
       2: {
         id: 2,
         username: "rdale__400",
         email: "reberavi99@gmail.com"
         photo_ids: [4, 5], 
-        followers: [1, 2],
+        follower_ids: [1, 3],
+        following_ids: [1]
       }
       3: {
         id: 1,
         username: "bill@bill.net",
         email: "bill@bill.netnet"
         photo_ids: [],  
-        followers: [],     
+        follower_ids: [],
+        following_ids: [1, 2]     
     },
     photos: {
       1: {
