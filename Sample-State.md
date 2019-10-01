@@ -4,7 +4,7 @@
     users: {
       1: {
         id: 1,
-        username: "hundred_acres",
+        username: "CJdope",
         email: "jramos45@gmail.com"
         photo_ids: [1, 2, 3],
         follower_ids: [2], 
