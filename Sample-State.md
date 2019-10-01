@@ -25,6 +25,7 @@
         id: 1,
         location: "Minsk, Belarus"
         description: "Shades of Blue Canon 70D 50mm USM II",
+        image_url: "https://bit.ly/2oeO0jS"
         popular: false,
         author_id: 1
       },
@@ -32,6 +33,7 @@
         id: 1,
         location: "Fortaleza, Brazil"
         description: "untitled Nikon d3700",
+        image_url: "https://bit.ly/2niZTp8"
         popular: false,
         author_id: 1
       },
@@ -39,6 +41,7 @@
         id: 1,
         location: "Cairo, Egypt"
         description: "Grooves Canon 70D 50mm USM II",
+        image_url: "https://bit.ly/2obPbka"
         popular: false,
         author_id: 1
       },
