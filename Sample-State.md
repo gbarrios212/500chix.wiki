@@ -48,7 +48,8 @@
       4: {
         id: 1,
         location: "Rochester, New York"
-        description: "John and I took off this morning without a plan",
+        description: "took off this morning",
+        image_url: "https://bit.ly/2mCwwh7"
         popular: true,
         author_id: 2
       },
