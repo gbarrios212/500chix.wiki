@@ -31,7 +31,6 @@
         id: 1,
         location: "Minsk, Belarus"
         description: "Blue Canon 70D 50mm USM II",
-        image_url: "https://bit.ly/2oeO0jS"
         popular: false,
         author_id: 1,
         likes: [],
@@ -41,7 +40,6 @@
         id: 1,
         location: "Fortaleza, Brazil"
         description: "untitled Nikon d3700",
-        image_url: "https://bit.ly/2niZTp8"
         popular: false,
         author_id: 1,
         likes: [],
@@ -51,7 +49,6 @@
         id: 1,
         location: "Cairo, Egypt"
         description: "Grooves Canon 70D 50mm USM II",
-        image_url: "https://bit.ly/2obPbka"
         popular: false,
         author_id: 1,
         likes: [],
@@ -61,7 +58,6 @@
         id: 1,
         location: "Rochester, New York"
         description: "took off this morning",
-        image_url: "https://bit.ly/2mCwwh7"
         popular: true,
         author_id: 2,
         likes: [2, 3],
@@ -71,7 +67,6 @@
         id: 1,
         location: "Brooklyn, New York"
         description: "Feeling blue",
-        image_url: "https://bit.ly/2o9YP72"
         popular: true,
         author_id: 2,
         likes: [1],
