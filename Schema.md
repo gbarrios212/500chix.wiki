@@ -23,16 +23,17 @@
 | `id` | integer | not null, primary key |
 | `location` | string | not null |
 | `description` | text | not null |
-| `image_url` | string | |
-| `popular` | boolean | not null, default false |
+| `lat` | integer | |
+| `long` | integer | |
 | `author_id` | integer | not null, indexed, foreign key |
-| `category_id` | integer | foreign key |
+| `category_id` | integer | indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `author_id` references `users`
 * `category_id` references `categories`
 * index on `:author_id, unique: true`
+* index on `:category_id`
 * has one `author` 
 * has many `likes`
 * has many `comments` 
@@ -49,6 +50,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* index on `[:user_id, :photo_id], unique: true`
 * `user_id` references `users`
 * `photo_id` references `photos`
 * belongs to one `photo` 
@@ -62,13 +64,14 @@
 | `body` | text | not null |
 | `author_id` | integer | not null, indexed, foreign key |
 | `photo_id` | integer | not null, indexed, foreign key |
-| `parent_comment_id` | integer | foreign key |
+| `parent_comment_id` | integer | indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `author_id` references `users`
 * `photo_id` references `photos`
 * `parent_comment_id` references `comments`, is optional
+* index on `parent_comment_id`
 
 ## `follows`
 | column name | data type | details | 
@@ -81,7 +84,7 @@
 
 * `following_id` references `users`
 * `follower_id` references `users`
-
+* index on `[:following_id, :follower_id], unique: true`
 
 ## `categories` (bonus)
 | column name | data type | details | 
