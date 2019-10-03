@@ -14,29 +14,25 @@
 * `/signup` 
   * `SessionForm` 
       
-* `/photo/:photoId/queryString`
-  * `PhotoDetail`
-  * `CommentIndex`
-  
-    
 * `/:username`
    * `ProfileComponent` 
    * `PhotoIndex` 
    * `CreatePhotoForm` (hidden)
-   * `
 
 * `/:username/galleries` 
    * `PhotoIndexItem` (thumbnail Link to="/:username/galleries/:gallery )
 
 * `/:username/galleries/:gallery`
-   * `PhotoIndex` (gallery) 
+   * `PhotoIndex` (gallery)
+    * `PhotoIndexItem` 
 
-* `/:username/groups` 
-  
-* `/user/:userId/galleries/:gallery`
-   * `GalleryIndex` 
-   * `PhotoIndexItem`
+* `/photo/:photoId/queryString`
+  * `PhotoIndexItem`
+  * `CommentIndex`
+
 * `/liked` 
+  * `PhotoIndex`
+    * `PhotoIndexItem`
 
 * `/manage/upload` 
   * `CreatePhotoForm`
