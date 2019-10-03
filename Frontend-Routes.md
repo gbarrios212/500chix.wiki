@@ -13,18 +13,17 @@
 
 * `/signup` 
   * `SessionForm` 
-
-* `/popular`  
-  * `PhotoIndex`
-    * `PhotoIndexItem` 
-      * `CommentIndex` 
       
 * `/photo/:photoId/queryString`
   * `PhotoDetail`
+  * `CommentIndex`
+  
     
 * `/:username`
    * `ProfileComponent` 
    * `PhotoIndex` 
+   * `CreatePhotoForm` (hidden)
+   * `
 
 * `/:username/galleries` 
    * `PhotoIndexItem` (thumbnail Link to="/:username/galleries/:gallery )
@@ -43,7 +42,7 @@
   * `CreatePhotoForm`
   * `EditPhotoForm`
   
-* `/manage/all_photos/`
+* `/manage/public/`
   * `PhotoIndex`
   * `EditPhotoForm`
   
@@ -51,3 +50,8 @@ bonus
 * /messenger 
 * /manage/public
 * /blog
+
+* `/popular`  
+  * `PhotoIndex`
+    * `PhotoIndexItem` 
+      * `CommentIndex` 
