@@ -15,9 +15,9 @@
   * `SessionForm` 
 
 * `/popular`  
-  * `photoIndex`
-    * `photoIndexItem` 
-      * `commentIndex` 
+  * `PhotoIndex`
+    * `PhotoIndexItem` 
+      * `CommentIndex` 
       
 * `/photo/:photoId/queryString`
   * `PhotoDetail`
@@ -27,7 +27,7 @@
    * `PhotoIndex` 
 
 * `/:username/galleries` 
-   * `PhotoDetail` (thumbnail Link to="/:username/galleries/:gallery )
+   * `PhotoIndexItem` (thumbnail Link to="/:username/galleries/:gallery )
 
 * `/:username/galleries/:gallery`
    * `PhotoIndex` (gallery) 
