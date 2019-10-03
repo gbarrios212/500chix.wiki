@@ -14,7 +14,6 @@
 * `/signup` 
   * `SessionForm` 
 
-* 
 * `/popular`  
   * `photoIndex`
     * `photoIndexItem` 
@@ -23,7 +22,6 @@
 * `/photo/:photoId/queryString`
   * `PhotoDetail`
     
-  
 * `/:username`
    * `ProfileComponent` 
    * `PhotoIndex` 
@@ -38,7 +36,6 @@
 
 * `/:username/groups` 
   
-
 * `/user/:userId/galleries/:gallery`
    * `GalleryIndex` 
    * `photoIndexItemComponent`
