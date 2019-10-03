@@ -27,7 +27,7 @@
    * `PhotoIndex` 
 
 * `/:username/galleries` 
-   * Link to="/:username/galleries/:gallery 
+   * `PhotoDetail` (thumbnail Link to="/:username/galleries/:gallery )
 
 * `/:username/galleries/:gallery`
    * `PhotoIndex` (gallery) 
