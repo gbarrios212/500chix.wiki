@@ -36,11 +36,15 @@
   
 * `/user/:userId/galleries/:gallery`
    * `GalleryIndex` 
-   * `photoIndexItemComponent`
+   * `PhotoIndexItem`
 * `/liked` 
 
 * `/manage/upload` 
   * `CreatePhotoForm`
+  * `EditPhotoForm`
+  
+* `/manage/all_photos/`
+  * `PhotoIndex`
   
 bonus 
 * /messenger 
