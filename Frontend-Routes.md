@@ -25,8 +25,6 @@
 * `/:username`
    * `ProfileComponent` 
    * `PhotoIndex` 
-   *onClick - Followers
-   *onClick - Following 
 
 * `/:username/galleries` 
    * Link to="/:username/galleries/:gallery 
