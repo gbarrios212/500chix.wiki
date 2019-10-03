@@ -8,47 +8,46 @@
   * IF LOGGED OUT splash
   * IF LOGGED IN PhotosIndex
 
-* /login
-  * SessionForm 
+* `/login`
+  * `SessionForm`
 
-* /signup 
-  *SessionForm 
+* `/signup` 
+  * `SessionForm` 
 
 * 
-* /popular  
-  * photoIndex 
-    * photoIndexItem 
-      * commentDetail 
+* `/popular`  
+  * `photoIndex`
+    * `photoIndexItem` 
+      * `commentDetail` 
       
-* /photo/:photoId/queryString
-  * PhotoDetail
+* `/photo/:photoId/queryString`
+  * `PhotoDetail`
     
   
-* /:username
-   * ProfileComponent 
-   * PhotoIndex 
+* `/:username`
+   * `ProfileComponent` 
+   * `PhotoIndex` 
    *onClick - Followers
    *onClick - Following 
 
-* /:username/galleries 
+* `/:username/galleries` 
    * Link to="/:username/galleries/:gallery 
 
-* /:username/galleries/:gallery
-   * PhotoIndex (gallery) 
+* `/:username/galleries/:gallery`
+   * `PhotoIndex` (gallery) 
 
-* /:username/groups 
+* `/:username/groups` 
   
 
-* /user/:userId/galleries/galleryName
-   * GalleryIndex 
-   * photoIndexItemComponent
-* /liked 
+* `/user/:userId/galleries/:gallery`
+   * `GalleryIndex` 
+   * `photoIndexItemComponent`
+* `/liked` 
 
-* /manage/upload 
-  * CreatePhotoForm
+* `/manage/upload` 
+  * `CreatePhotoForm`
   
 bonus 
 * /messenger 
 * /manage/public
-
-
+* /blog
