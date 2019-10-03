@@ -4,9 +4,9 @@
     *  Main 
     * `Footer`
 
-* /
-  * IF LOGGED OUT splash
-  * IF LOGGED IN PhotosIndex
+* `/`
+  * IF LOGGED OUT `splash`
+  * IF LOGGED IN `PhotosIndex`
 
 * `/login`
   * `SessionForm`
