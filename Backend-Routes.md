@@ -9,18 +9,18 @@
   * `POST/api/session` - log in
   * `DELETE/api/session` - log out 
 ### `photos`
-  * `GET /api/photos` - returns collection of photos 
-  * `GET /api/photos/:photo_id` - returns single photo
+  * `GET /api/photos` - return collection of photos 
+  * `GET /api/photos/:photo_id` - return single photo
   * `POST /api/photos` - create single photo
-  * `PATCH /api/photos/:photo_id` - updates single photo
-  * `DESTROY /api/photos/:photo_id` - deletes single photo
+  * `PATCH /api/photos/:photo_id` - update single photo
+  * `DESTROY /api/photos/:photo_id` - delete single photo
 ### `likes` 
   * `POST /api/photos/:photo_id/likes` - like a photo
   * `DELETE /api/photos/:photo_id/likes` - unlike a photo
 ### `comments` 
-  * `GET /api/comments` - returns collection of comments 
-  * `POST /api/photos` - create single photo
-  * `PATCH /api/comments/:comment_id` - updates comment
-  * `DESTROY /api/comments/:comment_id` - deletes comment
+  * `GET /api/comments` - return collection of comments 
+  * `POST /api/photos` - create comment
+  * `PATCH /api/comments/:comment_id` - update comment
+  * `DESTROY /api/comments/:comment_id` - delete comment
 ### `follows` 
   Not sure how to fill this one out
