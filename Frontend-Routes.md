@@ -1,12 +1,20 @@
 * `Root`
   * `App`
     * `NavBar` 
-    * Main 
+    *  Main 
     * `Footer`
 
 * /
+  * IF LOGGED OUT splash
+  * IF LOGGED IN PhotosIndex
 
+* /login
+  * SessionForm 
 
+* /signup 
+  *SessionForm 
+
+* 
 * /popular  
   * photoIndex 
     * photoIndexItem 
@@ -16,15 +24,31 @@
   * PhotoDetail
     
   
-* /user/:userId
+* /:username
    * ProfileComponent 
    * PhotoIndex 
+   *onClick - Followers
+   *onClick - Following 
 
-* /user/:userId/galleries 
-   * PhotoIndexComponent
+* /:username/galleries 
+   * Link to="/:username/galleries/:gallery 
+
+* /:username/galleries/:gallery
+   * PhotoIndex (gallery) 
+
+* /:username/groups 
+  
 
 * /user/:userId/galleries/galleryName
    * GalleryIndex 
    * photoIndexItemComponent
+* /liked 
 
+* /manage/upload 
+  * CreatePhotoForm
   
+bonus 
+* /messenger 
+* /manage/public
+
+
