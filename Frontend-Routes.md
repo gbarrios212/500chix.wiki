@@ -17,7 +17,7 @@
 * `/popular`  
   * `photoIndex`
     * `photoIndexItem` 
-      * `commentDetail` 
+      * `commentIndex` 
       
 * `/photo/:photoId/queryString`
   * `PhotoDetail`
