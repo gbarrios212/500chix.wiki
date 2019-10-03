@@ -45,6 +45,7 @@
   
 * `/manage/all_photos/`
   * `PhotoIndex`
+  * `EditPhotoForm`
   
 bonus 
 * /messenger 
