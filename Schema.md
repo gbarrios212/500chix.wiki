@@ -39,7 +39,6 @@
 * has many `comments` 
 * has many `follows` through `author` 
 * has many `categories` 
-* pulse? views? description options?
 
 ## `likes`
 | column name | data type | details | 
