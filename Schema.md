@@ -23,8 +23,8 @@
 | `id` | integer | not null, primary key |
 | `location` | string | not null |
 | `description` | text | not null |
-| `lat` | integer | |
-| `long` | integer | |
+| `lat` | float | |
+| `long` | float | |
 | `author_id` | integer | not null, indexed, foreign key |
 | `category_id` | integer | indexed, foreign key |
 | `created_at` | datetime | not null |
