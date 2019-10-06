@@ -39,6 +39,19 @@
 * has many `comments` 
 * has many `follows` through `author` 
 * has many `categories` 
+* has and belongs to many `galleries`, optional: true 
+
+
+## `galleries`
+| column name | data type | details | 
+| :--- | :--- | :--- |
+| 
+
+* has and belongs to many `photos`, optional: true 
+
+## `galleries_photos`
+| column name | data type | details | 
+| :--- | :--- | :--- |
 
 ## `likes`
 | column name | data type | details | 
