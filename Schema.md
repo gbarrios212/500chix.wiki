@@ -83,8 +83,9 @@
 
 * `author_id` references `users`
 * `photo_id` references `photos`
-* `parent_comment_id` references `comments`, is optional
+* `parent_comment_id` references `comments`
 * index on `parent_comment_id`
+* has one `parent_comment_id`, optional: true
 
 ## `follows`
 | column name | data type | details | 
