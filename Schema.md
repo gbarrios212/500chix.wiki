@@ -53,6 +53,7 @@
 * `user_id` references `users`
 * `photo_id` references `photos`
 * belongs to one `photo` 
+* belongs to one `user`
 * belongs to one `author` through `photo` 
 
 
