@@ -34,12 +34,13 @@
 * `category_id` references `categories`
 * index on `:author_id, unique: true`
 * index on `:category_id`
-* has one `author` 
-* has many `likes`
-* has many `comments` 
-* has many `follows` through `author` 
-* has many `categories` 
-* has and belongs to many `galleries`, optional: true 
+* associations:
+  * has one `author` 
+  * has many `likes`
+  * has many `comments` 
+  * has many `follows` through `author` 
+  * has many `categories` 
+  * has and belongs to many `galleries`, optional: true 
 
 
 ## `galleries`
@@ -65,9 +66,10 @@
 * index on `[:user_id, :photo_id], unique: true`
 * `user_id` references `users`
 * `photo_id` references `photos`
-* belongs to one `photo` 
-* belongs to one `user`
-* belongs to one `author` through `photo` 
+* associations:
+  * belongs to one `photo` 
+  * belongs to one `user`
+  * belongs to one `author` through `photo` 
 
 
 ## `comments`
@@ -85,7 +87,8 @@
 * `photo_id` references `photos`
 * `parent_comment_id` references `comments`
 * index on `parent_comment_id`
-* has one `parent_comment_id`, optional: true
+* associations:
+  * has one `parent_comment_id`, optional: true
 
 ## `follows`
 | column name | data type | details | 
