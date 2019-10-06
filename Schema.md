@@ -50,17 +50,26 @@
   * has many `categories` 
   * has and belongs to many `galleries`, optional: true 
 
-
 ## `galleries`
 | column name | data type | details | 
 | :--- | :--- | :--- |
+| `id` | integer | not null, primary key |
+| name | string | not null |
+| description | text |  |
+| author_id | int | not null |
 
+* `author_id` references `users` 
 * associations:
+  * belongs to `user` 
   * has and belongs to many `photos`, optional: true 
 
 ## `galleries_photos`
 | column name | data type | details | 
 | :--- | :--- | :--- |
+| gallery_id| int| foreign key |
+| photo_id| int | foreign key |
+* `gallery_id` references `gallery`
+* `photo_id` references `photo`
 
 ## `likes`
 | column name | data type | details | 
