@@ -97,6 +97,9 @@
 * index on `parent_comment_id`
 * associations:
   * has one `parent_comment_id`, optional: true
+  * belongs to `photo`
+  * has one `author`
+  * has many `replies`
 
 ## `follows`
 | column name | data type | details | 
