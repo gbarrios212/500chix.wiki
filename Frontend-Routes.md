@@ -1,46 +1,60 @@
 * `Root`
   * `App`
     * `NavBar` 
-    *  Main 
+    * `Main` 
     * `Footer`
 
 * `/`
-  * IF LOGGED OUT `splash`
+  * IF LOGGED OUT `Splash`
   * IF LOGGED IN `PhotosIndex`
 
 * `/login`
-  * `SessionForm`
+  * `CreateSessionFormContainer`
+    * `CreateSessionForm`
 
 * `/signup` 
-  * `SessionForm` 
-      
+  * `CreateUserFormContainer`
+    * `CreateUserForm`
+
 * `/:username`
    * `ProfileComponent` 
-   * `PhotoIndex` 
-   * `CreatePhotoForm` (hidden)
+      * `AvatarComponent` 
+   * `UserPhotoIndex`
+      * `UserPhotoIndexItem` 
+   * `CreatePhotoFormContainer` (hidden)
+      *`CreatePhotoForm` (hidden)
 
-* `/:username/galleries` 
-   * `PhotoIndexItem` (thumbnail Link to="/:username/galleries/:gallery )
+* `/:username/galleries`
+   * `GalleryPhotoThumbnailsIndex
+     * `GalleryPhotoThumbnailsItem` (thumbnail Link to="/:username/galleries/:gallery )
 
 * `/:username/galleries/:gallery`
-   * `PhotoIndex` (gallery)
-    * `PhotoIndexItem` 
+   * `GalleryPhotoIndex` 
+    * `GalleryPhotoIndexItem` 
 
 * `/photo/:photoId/queryString`
-  * `PhotoIndexItem`
-  * `CommentIndex`
+  * `PhotoShow`
+    * `CommentIndex`
+      * `CommentIndexItem`
+    * `PhotoInfoComponent`
+      * `DescriptionComponent` 
+      * `LikesComponent
 
 * `/liked` 
-  * `PhotoIndex`
-    * `PhotoIndexItem`
+  * `LikedPhotoIndex`
+    * `LikedPhotoIndexItem`
 
 * `/manage/upload` 
-  * `CreatePhotoForm`
-  * `EditPhotoForm`
+  * `PostPhotoForm
+  * `CreatePhotoFormContainer`
+    * `CreatePhotoForm`
+  * `EditPhotoFormContainer`
+    * `EditPhotoForm`
   
 * `/manage/public/`
-  * `PhotoIndex`
-  * `EditPhotoForm`
+  * `UserPhotoIndex`
+  * `EditPhotoFormContainer`
+    * `EditPhotoForm`
   
 bonus 
 * `/messenger` 
