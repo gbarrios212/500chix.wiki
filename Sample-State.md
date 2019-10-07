@@ -76,7 +76,7 @@
         comments: []
       }
     },
-    comments: {
+    commentIds: {
       1: {
         id: 1,
         body: "great photo love bill" 
