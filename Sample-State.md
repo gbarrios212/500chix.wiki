@@ -7,6 +7,7 @@
         username: "CJdope",
         email: "jramos45@gmail.com"
         photo_ids: [1, 2, 3],
+        likedPhotoIds: [4],
         follower_ids: [2], 
         following_ids: [2]
       },
@@ -15,6 +16,7 @@
         username: "rdale__400",
         email: "reberavi99@gmail.com"
         photo_ids: [4, 5], 
+        likedPhotoIds: [],
         follower_ids: [1, 3],
         following_ids: [1]
       }
@@ -23,6 +25,7 @@
         username: "bill@bill.net",
         email: "bill@bill.netnet"
         photo_ids: [],  
+        likedPhotoIds: [4, 5],
         follower_ids: [],
         following_ids: [1, 2]     
     },
@@ -104,23 +107,6 @@
         body: "Love the lighting here!" 
         author_id: 2,
         photo_id: 2
-      }
-    },
-    Likes: {
-      1: {
-        id: 1
-        user_id: 3,
-        photo_id: 5,
-      },
-      2: {
-        id: 2
-        user_id: 1,
-        photo_id: 4,
-      },
-      3: {
-        id: 3
-        user_id: 3,
-        photo_id: 4,
       }
     },
     Follows: {
