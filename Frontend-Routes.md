@@ -51,7 +51,7 @@
   * `EditPhotoFormContainer`
     * `EditPhotoForm`
   
-* `/manage/public/`
+* `/manage/edit/`
   * `UserPhotoIndex`
   * `EditPhotoFormContainer`
     * `EditPhotoForm`
