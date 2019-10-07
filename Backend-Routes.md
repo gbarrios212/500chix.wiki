@@ -17,7 +17,7 @@
   * `DELETE /api/photos/:id` - delete single photo
 ### `likes` 
   * `POST /api/photos/:photo_id/likes` - like a photo
-  * `DELETE /api/photos/:photo_id/likes/:like_id` - unlike a photo
+  * `DELETE /api/likes/:like_id` - unlike a photo
 ### `comments` 
   * `GET /api/comments` - return collection of comments 
   * `POST /api/comments` - create comment
@@ -25,4 +25,4 @@
   * `DELETE /api/comments/:comment_id` - delete comment
 ### `follows` 
   * `POST /api/photos/:user_id/follows` - follow a user
-  * `DELETE /api/photos/:user_id/follows/:follows_id` - unfollow a user
+  * `DELETE /api/follows/:follows_id` - unfollow a user
