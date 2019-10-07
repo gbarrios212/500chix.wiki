@@ -120,7 +120,3 @@
   },
   session: { currentUserId: 3 }
 }
-
-Q: keep likes as array on photo? 
-Q: keep follows as array on users?
-       Q: reference follow id or users id?
