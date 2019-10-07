@@ -19,7 +19,7 @@
         likedPhotoIds: [],
         follower_ids: [1, 3],
         following_ids: [1]
-      }
+      },
       3: {
         id: 1,
         username: "bill@bill.net",
@@ -28,7 +28,8 @@
         likedPhotoIds: [4, 5],
         follower_ids: [],
         following_ids: [1, 2]     
-    },
+      },
+    }
     photos: {
       1: {
         id: 1,
