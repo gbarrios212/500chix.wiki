@@ -29,7 +29,7 @@
         follower_ids: [],
         following_ids: [1, 2]     
       }
-    }
+    },
     photos: {
       1: {
         id: 1,
