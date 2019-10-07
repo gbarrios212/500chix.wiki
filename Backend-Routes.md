@@ -19,8 +19,8 @@
   * `POST /api/photos/:photo_id/likes` - like a photo
   * `DELETE /api/likes/:like_id` - unlike a photo
 ### `comments` 
-  * `GET /api/comments` - return collection of comments 
-  * `POST /api/comments` - create comment
+  * `GET /api/photos/:photo_id/comments` - return collection of comments 
+  * `POST /api/photos/:photo_id/comments` - create comment
   * `PATCH /api/comments/:comment_id` - update comment
   * `DELETE /api/comments/:comment_id` - delete comment
 ### `follows` 
