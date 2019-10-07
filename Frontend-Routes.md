@@ -25,7 +25,7 @@
       * `CreatePhotoForm` (hidden)
 
 * `/:userId/galleries`
-   * `GalleryPhotoThumbnailsIndex
+   * `GalleryPhotoThumbnailsIndex`
      * `GalleryPhotoThumbnailsItem` (thumbnail Link to="/:username/galleries/:gallery )
 
 * `/:userId/galleries/:galleryId`
@@ -38,14 +38,14 @@
       * `CommentIndexItem`
     * `PhotoInfoComponent`
       * `DescriptionComponent` 
-      * `LikesComponent
+      * `LikesComponent`
 
 * `/liked` 
   * `LikedPhotoIndex`
     * `LikedPhotoIndexItem`
 
 * `/manage/upload` 
-  * `PostPhotoForm
+  * `PostPhotoForm`
   * `CreatePhotoFormContainer`
     * `CreatePhotoForm`
   * `EditPhotoFormContainer`
