@@ -109,23 +109,6 @@
         photo_id: 2
       }
     },
-    Follows: {
-      1: {
-        id: 1,
-        following_id: 2 
-        follower_id: 3,
-      },
-      2: {
-        id: 2,
-        following_id: 2 
-        follower_id: 1,
-      },
-      3: {
-        id: 3,
-        following_id: 1 
-        follower_id: 2,
-      },
-    }
   },
   ui: {
     loading: true/false
