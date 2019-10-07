@@ -16,7 +16,7 @@
   * `CreateUserFormContainer`
     * `CreateUserForm`
 
-* `/:username`
+* `/:userId`
    * `ProfileComponent` 
       * `AvatarComponent` 
    * `UserPhotoIndex`
@@ -24,11 +24,11 @@
    * `CreatePhotoFormContainer` (hidden)
       *`CreatePhotoForm` (hidden)
 
-* `/:username/galleries`
+* `/:userId/galleries`
    * `GalleryPhotoThumbnailsIndex
      * `GalleryPhotoThumbnailsItem` (thumbnail Link to="/:username/galleries/:gallery )
 
-* `/:username/galleries/:gallery`
+* `/:userId/galleries/:galleryId`
    * `GalleryPhotoIndex` 
     * `GalleryPhotoIndexItem` 
 
