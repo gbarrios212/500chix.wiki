@@ -22,7 +22,7 @@
    * `UserPhotoIndex`
       * `UserPhotoIndexItem` 
    * `CreatePhotoFormContainer` (hidden)
-      *`CreatePhotoForm` (hidden)
+      * `CreatePhotoForm` (hidden)
 
 * `/:userId/galleries`
    * `GalleryPhotoThumbnailsIndex
