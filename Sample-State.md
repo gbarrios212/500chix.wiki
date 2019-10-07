@@ -36,7 +36,7 @@
         description: "Blue Canon 70D 50mm USM II",
         popular: false,
         author_id: 1,
-        likes: [],
+        likedUserIds: [],
         comments: [1, 2]
       },
       2: {
@@ -45,7 +45,7 @@
         description: "untitled Nikon d3700",
         popular: false,
         author_id: 1,
-        likes: [],
+        likedUserIds: [],
         comments: [5]
       },
       3: {
@@ -54,7 +54,7 @@
         description: "Grooves Canon 70D 50mm USM II",
         popular: false,
         author_id: 1,
-        likes: [],
+        likedUserIds: [],
         comments: []
       },
       4: {
@@ -63,7 +63,7 @@
         description: "took off this morning",
         popular: true,
         author_id: 2,
-        likes: [2, 3],
+        likedUserIds: [2, 3],
         comments: [3, 4]
       },
       5: {
@@ -72,7 +72,7 @@
         description: "Feeling blue",
         popular: true,
         author_id: 2,
-        likes: [1],
+        likedUserIds: [1],
         comments: []
       }
     },
