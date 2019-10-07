@@ -43,10 +43,12 @@
   * `EditPhotoForm`
   
 bonus 
-* /messenger 
-* /manage/public
-* /blog
-
+* `/messenger` 
+    * `MessageComponent`
+* `/blog`
+  * `ArticleComponent`
+    * `CommentIndex` 
+      * `CommentIndexItem`
 * `/popular`  
   * `PhotoIndex`
     * `PhotoIndexItem` 
