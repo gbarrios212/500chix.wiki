@@ -24,5 +24,5 @@
   * `PATCH /api/comments/:comment_id` - update comment
   * `DELETE /api/comments/:comment_id` - delete comment
 ### `follows` 
-  * `POST /api/photos/:user_id/follows` - follow a user
+  * `POST /api/users/:id/follows` - follow a user
   * `DELETE /api/follows/:follows_id` - unfollow a user
