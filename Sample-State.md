@@ -28,7 +28,7 @@
         likedPhotoIds: [4, 5],
         follower_ids: [],
         following_ids: [1, 2]     
-      },
+      }
     }
     photos: {
       1: {
