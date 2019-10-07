@@ -11,10 +11,10 @@
   * `DELETE/api/session` - log out 
 ### `photos`
   * `GET /api/photos` - return collection of photos 
-  * `GET /api/photos/:photo_id` - return single photo
+  * `GET /api/photos/:id` - return single photo
   * `POST /api/photos` - create single photo
-  * `PATCH /api/photos/:photo_id` - update single photo
-  * `DELETE /api/photos/:photo_id` - delete single photo
+  * `PATCH /api/photos/:id` - update single photo
+  * `DELETE /api/photos/:id` - delete single photo
 ### `likes` 
   * `POST /api/photos/:photo_id/likes` - like a photo
   * `DELETE /api/photos/:photo_id/likes/:like_id` - unlike a photo
