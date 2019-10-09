@@ -69,11 +69,12 @@
 ## `galleries_photos`
 | column name | data type | details | 
 | :--- | :--- | :--- |
-| `id` | int | primary key |
+| `id` | int | not null, primary key |
 | `gallery_id` | int| foreign key |
 | `photo_id` | int | foreign key |
 * `gallery_id` references `gallery`
 * `photo_id` references `photo`
+* index on `[:gallery_id, :photo_id], unique: true`
 
 ## `likes`
 | column name | data type | details | 
