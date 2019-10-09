@@ -31,9 +31,16 @@
 | `id` | integer | not null, primary key |
 | `name` | string | not null |
 | `location` | string | not null |
-| `description` | text | not null |
 | `lat` | float | |
 | `long` | float | |
+| `date_taken` | date | |
+| `camera` | string | |
+| `lens` | string | |
+| `focal_length` | string | |
+| `f_stop` | string | |
+| `shutter_speed` | string | |
+| `iso` | string | |
+| `description` | text | not null |
 | `author_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
