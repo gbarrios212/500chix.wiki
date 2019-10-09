@@ -54,9 +54,9 @@
 | column name | data type | details | 
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
-| name | string | not null |
-| description | text |  |
-| author_id | int | not null |
+| `name` | string | not null |
+| `description` | text |  |
+| `author_id` | int | not null |
 
 * `author_id` references `users` 
 * associations:
@@ -66,9 +66,9 @@
 ## `galleries_photos`
 | column name | data type | details | 
 | :--- | :--- | :--- |
-| id | int | primary key |
-| gallery_id | int| foreign key |
-| photo_id | int | foreign key |
+| `id` | int | primary key |
+| `gallery_id` | int| foreign key |
+| `photo_id` | int | foreign key |
 * `gallery_id` references `gallery`
 * `photo_id` references `photo`
 
