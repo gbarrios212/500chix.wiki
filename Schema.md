@@ -66,8 +66,9 @@
 ## `galleries_photos`
 | column name | data type | details | 
 | :--- | :--- | :--- |
-| gallery_id| int| foreign key |
-| photo_id| int | foreign key |
+| id | int | primary key |
+| gallery_id | int| foreign key |
+| photo_id | int | foreign key |
 * `gallery_id` references `gallery`
 * `photo_id` references `photo`
 
