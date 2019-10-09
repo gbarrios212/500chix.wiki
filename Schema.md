@@ -34,12 +34,10 @@
 | `lat` | float | |
 | `long` | float | |
 | `author_id` | integer | not null, indexed, foreign key |
-| `category_id` | integer | indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `author_id` references `users`
-* `category_id` references `categories`
 * index on `:author_id, unique: true`
 * index on `:category_id`
 * associations:
@@ -47,7 +45,6 @@
   * has many `likes`
   * has many `comments` 
   * has many `follows` through `author` 
-  * has many `categories` 
   * has many `photo_galleries`, optional: true 
   * has many `galleries` through `photo_galleries`, optional: true
 
