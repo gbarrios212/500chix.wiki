@@ -47,7 +47,6 @@
 
 * `author_id` references `users`
 * index on `:author_id, unique: true`
-* index on `:category_id`
 * associations:
   * has one `author` 
   * has many `likes`
