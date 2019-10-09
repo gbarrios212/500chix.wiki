@@ -37,7 +37,7 @@
 | `camera` | string | |
 | `lens` | string | |
 | `focal_length` | string | |
-| `f_stop` | string | |
+| `aperture` | string | |
 | `shutter_speed` | string | |
 | `iso` | string | |
 | `description` | text | not null |
