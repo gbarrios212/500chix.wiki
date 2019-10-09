@@ -48,7 +48,9 @@
   * has many `comments` 
   * has many `follows` through `author` 
   * has many `categories` 
-  * has and belongs to many `galleries`, optional: true 
+  * has many `photo_galleries`, optional: true 
+  * has many `galleries` through `photo_galleries`, optional: true
+
 
 ## `galleries`
 | column name | data type | details | 
@@ -61,7 +63,8 @@
 * `author_id` references `users` 
 * associations:
   * belongs to `user` 
-  * has and belongs to many `photos`, optional: true 
+  * has many `gallery_photos`, optional: true 
+  * has many `photos` through `gallery_photos`, optional: true
 
 ## `galleries_photos`
 | column name | data type | details | 
