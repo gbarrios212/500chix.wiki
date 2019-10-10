@@ -6,7 +6,7 @@
 * Users can sign up, sign in, log out
 * Users view a demo page and sample photography when logged out
 * Users can't use certain features without logging in (commenting on photographs and liking images)
-* Guests can access a login to view site features
+* Guests can access a common login to view site features
 
 ### 3. Pictures (10/10/2019, 2 days)
 * Users can upload photos 
