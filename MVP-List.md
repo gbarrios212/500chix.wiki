@@ -1,5 +1,4 @@
-# MVP List
-250px, a 500px clone, is a social media application that allows users to publicly share photographs that can be viewed and liked by other users.
+250px, a 500px clone, is a social media application that allows users to post photographs that can be viewed, liked, and shared by other users.
 
 ### 1. Hosting on Heroku (10/07/2019, 1 day)
 
