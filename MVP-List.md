@@ -11,7 +11,7 @@
 ### 3. Pictures (10/10/2019, 2 days)
 * Users can upload photos 
 * Users can include information about gear used 
-* Photos may given a category
+* Photos may be given a category
 * Photos can be viewed in fullscreen and carousel mode 
 
 ### 4. Comments, likes, and Shares (10/12/2019, 2 days)
