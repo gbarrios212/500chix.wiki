@@ -28,7 +28,8 @@
 * Users may follow other users 
 
 ### 7. Home Feed (10/17/2019, 1 day)
-* Users may view a collection of the most popular images by day in gallery view 
+* Users may view a collection of the most popular images by day in gallery view.  
+* Photo thumbnails on feed show photo author, title, date, likes, and total comments
 
 ### 8. A production README (10/18/2019, 0.5 days)
 
