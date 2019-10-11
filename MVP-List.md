@@ -13,6 +13,7 @@
 * Users can include information about gear used 
 * Photos may be given a category
 * Photos can be viewed in fullscreen and carousel mode 
+* Photos can be edited and deleted at any time by their authors. 
 
 ### 4. Comments, likes, and Shares (10/12/2019, 2 days)
 * Users can comment on and like photos. 
