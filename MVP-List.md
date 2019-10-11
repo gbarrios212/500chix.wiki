@@ -16,8 +16,8 @@
 * Photos can be edited and deleted at any time by their authors. 
 
 ### 4. Comments, likes, and Shares (10/12/2019, 2 days)
-* Users can comment on and like photos. 
-* Users can share photos in personally curated galleries. 
+* Logged in users can comment on and like photos. 
+* Logged in users can share photos in personally curated galleries. 
 
 ### 5. Profile Page (10/14/2019, 2 days)
 * Profile page displays user's photos
